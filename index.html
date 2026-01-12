@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enterprise-Grade Bubble Sort Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <header>
+    <h1>Enterprise-Grade Bubble Sort Visualizer</h1>
+  </header>
+
+  <section class="controls">
+    <button id="generateBtn">Generate Array</button>
+    <button id="sortBtn">Start Sorting</button>
+    <button id="resetBtn">Reset</button>
+
+    <label for="arraySizeRange">Array Size:</label>
+    <input type="range" id="arraySizeRange" min="10" max="50" value="20">
+    <span id="arraySizeValue">20</span>
+
+    <label for="speedRange">Speed:</label>
+    <input type="range" id="speedRange" min="50" max="1000" value="300">
+    <span id="speedValue">300ms</span>
+
+    <button id="themeToggle">Dark / Light</button>
+  </section>
+
+  <section class="stats">
+    <span id="iteration">Iteration: 0</span>
+    <span id="comparingIndices">Comparing: -</span>
+    <span>Swaps: <span id="swapCount">0</span></span>
+    <span>Array Size: <span id="arrayCount">0</span></span>
+  </section>
+
+  <section class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </section>
+
+  <section class="array-container" id="arrayContainer"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
